@@ -53,3 +53,25 @@ https://docs.google.com/forms/d/e/1FAIpQLSdgkYCW4hgpdcZ2ulLxyqmCcaRYphrB-3isqXSn
 - El tiempo de carga debe ser menor a 2 segundos.
 
 ---
+
+### 3. Requisitos Funcionales
+
+**RF-01 (Autenticación):**  
+El sistema debe permitir el registro e inicio de sesión mediante correo electrónico y contraseña.
+
+**RF-02 (Registro de Gastos):**  
+El sistema debe permitir registrar gastos indicando monto, categoría y fecha.
+
+**RF-03 (Almacenamiento):**  
+El sistema debe guardar los registros en una base de datos asociada al usuario autenticado.
+
+**RF-04 (Cálculo Automático):**  
+El sistema debe calcular automáticamente la suma total de gastos por categoría y período de tiempo.
+
+**RF-05 (Notificaciones):**  
+El sistema debe generar alertas automáticas antes del vencimiento de pagos registrados.
+
+**RF-06 (Metas de Ahorro):**  
+El sistema debe permitir definir metas de ahorro y mostrar el progreso porcentual alcanzado.
+
+---
